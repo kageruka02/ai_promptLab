@@ -1,0 +1,17 @@
+{
+  "name": "ai-promptlab-login-tests",
+  "version": "1.0.0",
+  "description": "Simple Jest test suite for login behavior",
+  "main": "login.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  },
+  "author": "",
+  "license": "ISC"
+}
